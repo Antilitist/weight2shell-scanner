@@ -1,0 +1,17 @@
+# scan outputs (hold your own file paths)
+scan-out/
+scan_results.csv
+scan_summary.md
+custom_nodes_audit.csv
+*.csv
+walk_paths.txt
+
+# test files
+test-models/
+test_models/
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
